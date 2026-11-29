@@ -1,0 +1,12 @@
+{
+ "ckpt": "ckpt/iwm_op3b_w5_s1",
+ "n_states": 1000,
+ "alpha1_vs_reference_identical": true,
+ "alpha1_vs_alpha0_flip_rate": 0.079,
+ "alpha0_vs_rf2_differ_rate": 0.135,
+ "alpha1_vs_rf2_differ_rate": 0.15,
+ "cv_feasibility_consistency_checked": 115,
+ "cv_feasibility_mismatches": 0,
+ "ms_per_decision_alpha1": 15.318666696548462,
+ "ms_per_decision_alpha0": 15.37280821800232
+}

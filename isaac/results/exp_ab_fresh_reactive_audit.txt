@@ -1,0 +1,17 @@
+arm | n | gamma orig [CI] | gamma fresh [CI] | P(reactive last) orig / fresh | reactive-MPC orig [CI] / fresh [CI]
+2s/mpc/collision | 168 | +0.00 [+0.00,+0.33] | +0.00 [+0.00,+0.33] | 0.006 / 0.002 | +0.101 [+0.012,+0.190] / +0.101 [+0.017,+0.188]
+    mean regret orig {'mpc': np.float64(0.595), 'dwa': np.float64(0.768), 'vo': np.float64(0.762), 'reactive': np.float64(0.696)} fresh {'mpc': np.float64(0.595), 'dwa': np.float64(0.768), 'vo': np.float64(0.762), 'reactive': np.float64(0.696)}
+2s/mpc/progress | 168 | +0.00 [+0.00,+0.33] | +0.00 [+0.00,+0.33] | 0.019 / 0.010 | +1.270 [+0.294,+2.283] / +1.284 [+0.360,+2.255]
+    mean regret orig {'mpc': np.float64(6.709), 'dwa': np.float64(8.591), 'vo': np.float64(8.534), 'reactive': np.float64(7.98)} fresh {'mpc': np.float64(6.709), 'dwa': np.float64(8.591), 'vo': np.float64(8.534), 'reactive': np.float64(7.994)}
+2s/reactive/collision | 168 | +0.20 [+0.00,+0.33] | +0.20 [-0.20,+0.33] | 0.004 / 0.002 | +0.089 [+0.006,+0.170] / +0.077 [-0.012,+0.162]
+    mean regret orig {'mpc': np.float64(0.607), 'dwa': np.float64(0.774), 'vo': np.float64(0.774), 'reactive': np.float64(0.696)} fresh {'mpc': np.float64(0.607), 'dwa': np.float64(0.774), 'vo': np.float64(0.774), 'reactive': np.float64(0.685)}
+2s/reactive/progress | 168 | +0.00 [+0.00,+1.00] | +0.00 [+0.00,+1.00] | 0.089 / 0.052 | +1.047 [+0.370,+1.749] / +0.977 [+0.310,+1.671]
+    mean regret orig {'mpc': np.float64(4.482), 'dwa': np.float64(5.904), 'vo': np.float64(5.892), 'reactive': np.float64(5.529)} fresh {'mpc': np.float64(4.482), 'dwa': np.float64(5.904), 'vo': np.float64(5.892), 'reactive': np.float64(5.459)}
+native/mpc/collision | 168 | +0.67 [+0.00,+1.00] | +0.67 [+0.00,+1.00] | 0.905 / 0.973 | +0.065 [+0.000,+0.139] / +0.077 [+0.023,+0.139]
+    mean regret orig {'mpc': np.float64(0.185), 'dwa': np.float64(0.202), 'vo': np.float64(0.196), 'reactive': np.float64(0.25)} fresh {'mpc': np.float64(0.185), 'dwa': np.float64(0.202), 'vo': np.float64(0.196), 'reactive': np.float64(0.262)}
+native/mpc/progress | 168 | +0.00 [+0.00,+1.00] | +0.00 [+0.00,+1.00] | 0.957 / 0.998 | +0.553 [-0.005,+1.156] / +0.805 [+0.303,+1.340]
+    mean regret orig {'mpc': np.float64(2.476), 'dwa': np.float64(2.418), 'vo': np.float64(2.407), 'reactive': np.float64(3.029)} fresh {'mpc': np.float64(2.476), 'dwa': np.float64(2.418), 'vo': np.float64(2.407), 'reactive': np.float64(3.28)}
+native/reactive/collision | 168 | +1.00 [-0.20,+1.00] | +1.00 [+0.00,+1.00] | 0.650 / 0.768 | +0.060 [-0.024,+0.147] / +0.071 [-0.006,+0.154]
+    mean regret orig {'mpc': np.float64(0.262), 'dwa': np.float64(0.298), 'vo': np.float64(0.304), 'reactive': np.float64(0.321)} fresh {'mpc': np.float64(0.262), 'dwa': np.float64(0.298), 'vo': np.float64(0.304), 'reactive': np.float64(0.333)}
+native/reactive/progress | 168 | +0.67 [-0.33,+1.00] | +0.67 [+0.00,+1.00] | 0.710 / 0.812 | +0.497 [-0.159,+1.175] / +0.580 [-0.029,+1.222]
+    mean regret orig {'mpc': np.float64(2.633), 'dwa': np.float64(2.955), 'vo': np.float64(2.952), 'reactive': np.float64(3.13)} fresh {'mpc': np.float64(2.633), 'dwa': np.float64(2.955), 'vo': np.float64(2.952), 'reactive': np.float64(3.213)}

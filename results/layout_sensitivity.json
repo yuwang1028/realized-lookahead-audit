@@ -1,0 +1,218 @@
+[
+  {
+    "layout": "corridor",
+    "cell": "low-low",
+    "brake": 2.4,
+    "delay_steps": 0,
+    "agent_scale": 0.5,
+    "mpc": 1.0,
+    "mpc_ci": [
+      1.0,
+      1.0
+    ],
+    "reactive": 0.94,
+    "rea_ci": [
+      0.89,
+      0.98
+    ],
+    "gain": 0.06
+  },
+  {
+    "layout": "corridor",
+    "cell": "high-commitment",
+    "brake": 0.6,
+    "delay_steps": 3,
+    "agent_scale": 0.5,
+    "mpc": 0.96,
+    "mpc_ci": [
+      0.92,
+      0.99
+    ],
+    "reactive": 0.85,
+    "rea_ci": [
+      0.78,
+      0.92
+    ],
+    "gain": 0.11
+  },
+  {
+    "layout": "corridor",
+    "cell": "high-evasion",
+    "brake": 2.4,
+    "delay_steps": 0,
+    "agent_scale": 2.0,
+    "mpc": 0.86,
+    "mpc_ci": [
+      0.79,
+      0.93
+    ],
+    "reactive": 0.91,
+    "rea_ci": [
+      0.85,
+      0.96
+    ],
+    "gain": -0.05
+  },
+  {
+    "layout": "corridor",
+    "cell": "both",
+    "brake": 0.6,
+    "delay_steps": 3,
+    "agent_scale": 2.0,
+    "mpc": 0.73,
+    "mpc_ci": [
+      0.64,
+      0.82
+    ],
+    "reactive": 0.73,
+    "rea_ci": [
+      0.64,
+      0.81
+    ],
+    "gain": 0.0
+  },
+  {
+    "layout": "blind_corner",
+    "cell": "low-low",
+    "brake": 2.4,
+    "delay_steps": 0,
+    "agent_scale": 0.5,
+    "mpc": 0.96,
+    "mpc_ci": [
+      0.92,
+      0.99
+    ],
+    "reactive": 0.79,
+    "rea_ci": [
+      0.71,
+      0.86
+    ],
+    "gain": 0.17
+  },
+  {
+    "layout": "blind_corner",
+    "cell": "high-commitment",
+    "brake": 0.6,
+    "delay_steps": 3,
+    "agent_scale": 0.5,
+    "mpc": 0.83,
+    "mpc_ci": [
+      0.75,
+      0.9
+    ],
+    "reactive": 0.66,
+    "rea_ci": [
+      0.57,
+      0.75
+    ],
+    "gain": 0.17
+  },
+  {
+    "layout": "blind_corner",
+    "cell": "high-evasion",
+    "brake": 2.4,
+    "delay_steps": 0,
+    "agent_scale": 2.0,
+    "mpc": 0.63,
+    "mpc_ci": [
+      0.5397500000000001,
+      0.72
+    ],
+    "reactive": 0.1,
+    "rea_ci": [
+      0.05,
+      0.16
+    ],
+    "gain": 0.53
+  },
+  {
+    "layout": "blind_corner",
+    "cell": "both",
+    "brake": 0.6,
+    "delay_steps": 3,
+    "agent_scale": 2.0,
+    "mpc": 0.54,
+    "mpc_ci": [
+      0.44,
+      0.64
+    ],
+    "reactive": 0.03,
+    "rea_ci": [
+      0.0,
+      0.06024999999999863
+    ],
+    "gain": 0.51
+  },
+  {
+    "layout": "warehouse",
+    "cell": "low-low",
+    "brake": 2.4,
+    "delay_steps": 0,
+    "agent_scale": 0.5,
+    "mpc": 0.95,
+    "mpc_ci": [
+      0.9,
+      0.99
+    ],
+    "reactive": 0.86,
+    "rea_ci": [
+      0.79,
+      0.93
+    ],
+    "gain": 0.09
+  },
+  {
+    "layout": "warehouse",
+    "cell": "high-commitment",
+    "brake": 0.6,
+    "delay_steps": 3,
+    "agent_scale": 0.5,
+    "mpc": 0.99,
+    "mpc_ci": [
+      0.97,
+      1.0
+    ],
+    "reactive": 0.74,
+    "rea_ci": [
+      0.6597500000000001,
+      0.82
+    ],
+    "gain": 0.25
+  },
+  {
+    "layout": "warehouse",
+    "cell": "high-evasion",
+    "brake": 2.4,
+    "delay_steps": 0,
+    "agent_scale": 2.0,
+    "mpc": 0.89,
+    "mpc_ci": [
+      0.83,
+      0.95
+    ],
+    "reactive": 0.7,
+    "rea_ci": [
+      0.61,
+      0.78
+    ],
+    "gain": 0.19
+  },
+  {
+    "layout": "warehouse",
+    "cell": "both",
+    "brake": 0.6,
+    "delay_steps": 3,
+    "agent_scale": 2.0,
+    "mpc": 0.75,
+    "mpc_ci": [
+      0.66,
+      0.83
+    ],
+    "reactive": 0.64,
+    "rea_ci": [
+      0.55,
+      0.73
+    ],
+    "gain": 0.11
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "op": "OP3_evasion_deficit",
+  "prediction": "gain large \u2014 hazards outrun maneuvering authority (the surprising arm; its reproduction carries the most external validity)",
+  "sensor": "depth",
+  "est_vel": true,
+  "depth_noise": false,
+  "v_max": 0.6001594066619873,
+  "a_brake": 3.0,
+  "a_brake_measured": 3.110693338131151,
+  "reactive": {
+    "success": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 2
+  },
+  "mpc": {
+    "success": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "n": 2
+  },
+  "gain": 0.0
+}

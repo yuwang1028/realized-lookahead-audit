@@ -1,0 +1,18 @@
+closed-loop (11-bank, OP4): {'mpc': 0.66, 'dwa': 0.43, 'vo': 0.37, 'reactive': 0.08} order ['mpc', 'dwa', 'vo', 'reactive']
+OP3b/2s/mpc/collision {'n_states': 200, 'spread': 0.865} None
+OP3b/2s/mpc/progress {'n_states': 200, 'spread': 1.0} None
+OP3b/2s/reactive/collision {'n_states': 200, 'spread': 0.925} None
+OP3b/2s/reactive/progress {'n_states': 200, 'spread': 1.0} None
+OP3b/native/mpc/collision {'n_states': 200, 'spread': 0.135} None
+OP3b/native/mpc/progress {'n_states': 200, 'spread': 0.875} None
+OP3b/native/reactive/collision {'n_states': 200, 'spread': 0.2} None
+OP3b/native/reactive/progress {'n_states': 200, 'spread': 0.79} None
+OP4/2s/mpc/collision {'n_states': 168, 'spread': 0.923, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.775, 'gamma': 0.667, 'gamma_ci': [0.0, 1.0]} {'mpc': 0.52, 'dwa': 0.65, 'vo': 0.64, 'reactive': 0.68}
+OP4/2s/mpc/progress {'n_states': 168, 'spread': 0.923, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.857, 'gamma': 0.667, 'gamma_ci': [0.0, 1.0]} {'mpc': 6.39, 'dwa': 7.78, 'vo': 7.75, 'reactive': 8.25}
+OP4/2s/reactive/collision {'n_states': 168, 'spread': 0.982, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.336, 'gamma': 0.0, 'gamma_ci': [-0.3333333333333333, 1.0]} {'mpc': 0.61, 'dwa': 0.71, 'vo': 0.7, 'reactive': 0.69}
+OP4/2s/reactive/progress {'n_states': 168, 'spread': 0.982, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.843, 'gamma': 0.667, 'gamma_ci': [0.0, 1.0]} {'mpc': 4.99, 'dwa': 5.79, 'vo': 5.74, 'reactive': 6.16}
+OP4/native/mpc/collision {'n_states': 168, 'spread': 0.762, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.019, 'gamma': -0.333, 'gamma_ci': [-1.0, 0.6]} {'mpc': 0.36, 'dwa': 0.39, 'vo': 0.38, 'reactive': 0.32}
+OP4/native/mpc/progress {'n_states': 168, 'spread': 0.774, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.022, 'gamma': -0.333, 'gamma_ci': [-1.0, 0.3333333333333333]} {'mpc': 4.31, 'dwa': 4.62, 'vo': 4.57, 'reactive': 3.86}
+OP4/native/reactive/collision {'n_states': 168, 'spread': 0.798, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.52, 'gamma': 0.333, 'gamma_ci': [-0.6666666666666666, 0.6666666666666666]} {'mpc': 0.36, 'dwa': 0.3, 'vo': 0.32, 'reactive': 0.37}
+OP4/native/reactive/progress {'n_states': 168, 'spread': 0.887, 'n_paired': 168, 'n_clusters': 45, 'p_reactive_last': 0.698, 'gamma': 0.333, 'gamma_ci': [-0.6666666666666666, 1.0]} {'mpc': 3.6, 'dwa': 3.24, 'vo': 3.28, 'reactive': 3.82}
+VERDICTS {'R1': 'FAIL', 'R2': 'PASS', 'R3': 'PASS'}

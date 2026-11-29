@@ -1,0 +1,25 @@
+== OP4: tau bootstrap, B=20000, planners=['mpc', 'vo', 'dwa', 'reactive'], CL order=['mpc', 'dwa', 'vo', 'reactive']
+[2s     mu=mpc      collision n=168 clusters= 45] tau=+0.00 CI[+0.00,+0.33] P(tau>0)=0.42 P(tau>=0.67)=0.01 mean=+0.12
+     P(reactive last)=0.01  P(mpc first)=0.98
+     pair concordance: mpc>vo 1.00  mpc>dwa 1.00  mpc>reactive 0.98  vo>dwa 0.25  vo>reactive 0.01  dwa>reactive 0.01
+[2s     mu=mpc      progress  n=168 clusters= 45] tau=+0.00 CI[+0.00,+0.33] P(tau>0)=0.30 P(tau>=0.67)=0.02 mean=+0.11
+     P(reactive last)=0.02  P(mpc first)=0.99
+     pair concordance: mpc>vo 1.00  mpc>dwa 1.00  mpc>reactive 0.99  vo>dwa 0.27  vo>reactive 0.03  dwa>reactive 0.02
+[2s     mu=reactive collision n=168 clusters= 45] tau=+0.20 CI[+0.00,+0.33] P(tau>0)=0.64 P(tau>=0.67)=0.01 mean=+0.18
+     P(reactive last)=0.00  P(mpc first)=0.98
+     pair concordance: mpc>vo 1.00  mpc>dwa 1.00  mpc>reactive 0.98  vo>dwa 0.35  vo>reactive 0.01  dwa>reactive 0.01
+[2s     mu=reactive progress  n=168 clusters= 45] tau=+0.00 CI[+0.00,+1.00] P(tau>0)=0.52 P(tau>=0.67)=0.10 mean=+0.21
+     P(reactive last)=0.09  P(mpc first)=1.00
+     pair concordance: mpc>vo 1.00  mpc>dwa 1.00  mpc>reactive 1.00  vo>dwa 0.34  vo>reactive 0.10  dwa>reactive 0.10
+[native mu=mpc      collision n=168 clusters= 45] tau=+0.67 CI[+0.00,+1.00] P(tau>0)=0.88 P(tau>=0.67)=0.61 mean=+0.59
+     P(reactive last)=0.90  P(mpc first)=0.62
+     pair concordance: mpc>vo 0.65  mpc>dwa 0.73  mpc>reactive 0.97  vo>dwa 0.18  vo>reactive 0.95  dwa>reactive 0.92
+[native mu=mpc      progress  n=168 clusters= 45] tau=+0.00 CI[+0.00,+1.00] P(tau>0)=0.68 P(tau>=0.67)=0.37 mean=+0.40
+     P(reactive last)=0.96  P(mpc first)=0.34
+     pair concordance: mpc>vo 0.39  mpc>dwa 0.41  mpc>reactive 0.97  vo>dwa 0.45  vo>reactive 0.98  dwa>reactive 0.98
+[native mu=reactive collision n=168 clusters= 45] tau=+1.00 CI[-0.20,+1.00] P(tau>0)=0.92 P(tau>=0.67)=0.68 mean=+0.73
+     P(reactive last)=0.65  P(mpc first)=0.83
+     pair concordance: mpc>vo 0.93  mpc>dwa 0.89  mpc>reactive 0.90  vo>dwa 0.64  vo>reactive 0.66  dwa>reactive 0.71
+[native mu=reactive progress  n=168 clusters= 45] tau=+0.67 CI[-0.33,+1.00] P(tau>0)=0.81 P(tau>=0.67)=0.67 mean=+0.58
+     P(reactive last)=0.71  P(mpc first)=0.87
+     pair concordance: mpc>vo 0.93  mpc>dwa 0.93  mpc>reactive 0.93  vo>dwa 0.45  vo>reactive 0.73  dwa>reactive 0.73

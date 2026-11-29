@@ -1,0 +1,24 @@
+{
+  "op": "OP1_reactive_sufficient",
+  "prediction": "gain(MPC-reactive) < 0.10 \u2014 neither deficit binds",
+  "v_max": 0.5000641345977783,
+  "a_brake": 3.0,
+  "a_brake_measured": 3.132395126493585,
+  "reactive": {
+    "success": 0.7166666666666667,
+    "ci": [
+      0.6,
+      0.8166666666666667
+    ],
+    "n": 60
+  },
+  "mpc": {
+    "success": 0.8166666666666667,
+    "ci": [
+      0.7166666666666667,
+      0.9
+    ],
+    "n": 60
+  },
+  "gain": 0.1
+}

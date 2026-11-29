@@ -1,0 +1,7 @@
+OP4 state 4 (ep17 t4): 88 replayed branches, outcome mismatches 0, choice mismatches 0, action-sequence mismatches 0
+OP4 state 29 (ep42 t40): 88 replayed branches, outcome mismatches 0, choice mismatches 0, action-sequence mismatches 0
+OP4 state 107 (ep35 t128): 88 replayed branches, outcome mismatches 0, choice mismatches 0, action-sequence mismatches 0
+OP4 state 140 (ep42 t120): 88 replayed branches, outcome mismatches 0, choice mismatches 0, action-sequence mismatches 0
+OP3b state 50 (ep18 t4): 88 replayed branches, outcome mismatches 0, choice mismatches 0, action-sequence mismatches 0
+OP3b state 87 (ep18 t216): 88 replayed branches, outcome mismatches 0, choice mismatches 0, action-sequence mismatches 0
+TOTAL {'branches': 528, 'outcome_mismatch': 0, 'choice_mismatch': 0, 'action_mismatch': 0} -> PASS

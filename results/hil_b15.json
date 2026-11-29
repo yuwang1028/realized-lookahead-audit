@@ -1,0 +1,5554 @@
+{
+ "device": "cuda",
+ "members": [
+  "ckpt/L3_wm_state_s0.pt",
+  "ckpt/L3_wm_state_s1.pt",
+  "ckpt/L3_wm_state_s2.pt"
+ ],
+ "cells": [
+  {
+   "K": 1,
+   "budget_ms": 15.0,
+   "n": 300,
+   "level": "L3",
+   "success": {
+    "mean": 0.7133333333333334,
+    "ci95": [
+     0.66,
+     0.7666666666666667
+    ]
+   },
+   "collision": {
+    "mean": 0.26666666666666666,
+    "ci95": [
+     0.21333333333333335,
+     0.31666666666666665
+    ]
+   },
+   "timeout": {
+    "mean": 0.02,
+    "ci95": [
+     0.006666666666666667,
+     0.03666666666666667
+    ]
+   },
+   "time": {
+    "mean": 19.3746666666667,
+    "ci95": [
+     18.28929166666669,
+     20.522041666666716
+    ]
+   },
+   "latency_ms": {
+    "p50": 13.682312500350235,
+    "p90": 13.793612099107122,
+    "mean": 13.688627450035508
+   },
+   "hold_steps": {
+    "mean": 1.0,
+    "hist": {
+     "1": 57860
+    }
+   },
+   "effective_hz": 10.0,
+   "episodes": [
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.700000000000053
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.900000000000013
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.099999999999994
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.999999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.80000000000004
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.799999999999981
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.799999999999995
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.000000000000014
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.100000000000072
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.600000000000023
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.799999999999981
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.499999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 43.70000000000035
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.499999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.50000000000012
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.599999999999985
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.399999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.300000000000033
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.999999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.1
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 48.300000000000416
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 44.700000000000365
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.09999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 47.70000000000041
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 12.199999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.599999999999989
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.599999999999989
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 40.3000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 32.100000000000186
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.499999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.09999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.5999999999999925
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.400000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.400000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.79999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 29.000000000000142
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.800000000000054
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 11.099999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.70000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.499999999999989
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.30000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 21.00000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.00000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 42.600000000000335
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.40000000000005
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 33.0000000000002
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.699999999999989
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.999999999999995
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.89999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 36.70000000000025
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.00000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.900000000000098
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 22.100000000000044
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.000000000000014
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.899999999999967
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 56.50000000000053
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 50.70000000000045
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.599999999999985
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 32.700000000000195
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 37.000000000000256
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 41.30000000000032
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 11.099999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 44.80000000000037
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 12.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.300000000000118
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.700000000000053
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.099999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.700000000000095
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.899999999999995
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 31.60000000000018
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.099999999999991
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.699999999999978
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 49.600000000000435
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.900000000000013
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.1999999999999975
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 36.50000000000025
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.099999999999987
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.499999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.500000000000064
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.099999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 27.200000000000117
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.300000000000047
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.600000000000037
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.400000000000034
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.900000000000013
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.499999999999968
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.699999999999989
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 28.500000000000135
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.199999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.90000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.099999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.599999999999985
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.699999999999989
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.099999999999991
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.39999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.09999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 4.899999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 34.70000000000022
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.60000000000008
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.300000000000075
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.30000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.800000000000097
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.999999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.400000000000034
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.89999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 11.099999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.199999999999969
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.299999999999994
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.29999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.499999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.799999999999992
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.299999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.899999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.799999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 28.80000000000014
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.499999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.000000000000014
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.799999999999985
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.999999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.200000000000017
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.899999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 28.10000000000013
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 30.000000000000156
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.200000000000088
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.400000000000105
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.000000000000043
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 29.200000000000145
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 47.70000000000041
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.700000000000024
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.999999999999988
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.499999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.199999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.20000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 40.1000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 30.700000000000166
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.599999999999982
+    }
+   ]
+  },
+  {
+   "K": 2,
+   "budget_ms": 15.0,
+   "n": 300,
+   "level": "L3",
+   "success": {
+    "mean": 0.8333333333333334,
+    "ci95": [
+     0.79,
+     0.8766666666666667
+    ]
+   },
+   "collision": {
+    "mean": 0.13333333333333333,
+    "ci95": [
+     0.09666666666666666,
+     0.17333333333333334
+    ]
+   },
+   "timeout": {
+    "mean": 0.03333333333333333,
+    "ci95": [
+     0.013333333333333334,
+     0.056666666666666664
+    ]
+   },
+   "time": {
+    "mean": 20.469000000000033,
+    "ci95": [
+     19.456566666666692,
+     21.58935000000005
+    ]
+   },
+   "latency_ms": {
+    "p50": 26.291049999599636,
+    "p90": 26.664135899409303,
+    "mean": 26.337256358194974
+   },
+   "hold_steps": {
+    "mean": 2.0,
+    "hist": {
+     "2": 30668
+    }
+   },
+   "effective_hz": 5.0,
+   "episodes": [
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.40000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.299999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.000000000000014
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.000000000000043
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.1
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.90000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.000000000000014
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.30000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.499999999999989
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 35.600000000000236
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 32.30000000000019
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.99999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.200000000000117
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 59.400000000000574
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.50000000000005
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.09999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 31.100000000000172
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.800000000000097
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.200000000000585
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 46.20000000000039
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 12.599999999999971
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 33.1000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 32.30000000000019
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.299999999999962
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.700000000000024
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.70000000000008
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.900000000000055
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.900000000000027
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.799999999999985
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 35.500000000000234
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.099999999999987
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.200000000000045
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.69999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 11.799999999999974
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.30000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.800000000000026
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.300000000000047
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 29.700000000000152
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.900000000000126
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.700000000000053
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.400000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.200000000000074
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.899999999999995
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.199999999999969
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.099999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.499999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.89999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 31.60000000000018
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 37.90000000000027
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.79999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 28.10000000000013
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.30000000000002
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.199999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.000000000000085
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 38.50000000000028
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.599999999999985
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.70000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.500000000000092
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.900000000000112
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.19999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.40000000000009
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.50000000000012
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.900000000000055
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.20000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.900000000000055
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.79999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 11.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.800000000000054
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 30.20000000000016
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.1999999999999975
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.800000000000097
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.999999999999991
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.80000000000004
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.200000000000088
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 30.100000000000158
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.699999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.300000000000033
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.500000000000036
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.60000000000008
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.499999999999968
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.69999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.400000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.300000000000118
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.09999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.100000000000044
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.799999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.099999999999991
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.500000000000078
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.70000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 15.199999999999962
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.30000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 29.50000000000015
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.500000000000036
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.900000000000027
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.40000000000012
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.700000000000024
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.700000000000024
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.69999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.699999999999964
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.199999999999969
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 28.300000000000132
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.499999999999979
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.499999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.10000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.000000000000043
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.500000000000107
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.50000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.200000000000017
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.600000000000037
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.800000000000054
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.800000000000125
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 26.200000000000102
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.600000000000037
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.60000000000005
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.20000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.1
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 30.700000000000166
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.200000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.30000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.499999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.199999999999962
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.700000000000067
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.900000000000112
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.40000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    }
+   ]
+  },
+  {
+   "K": 3,
+   "budget_ms": 15.0,
+   "n": 300,
+   "level": "L3",
+   "success": {
+    "mean": 0.8033333333333333,
+    "ci95": [
+     0.76,
+     0.85
+    ]
+   },
+   "collision": {
+    "mean": 0.15666666666666668,
+    "ci95": [
+     0.11666666666666667,
+     0.19666666666666666
+    ]
+   },
+   "timeout": {
+    "mean": 0.04,
+    "ci95": [
+     0.016666666666666666,
+     0.06333333333333334
+    ]
+   },
+   "time": {
+    "mean": 20.44633333333337,
+    "ci95": [
+     19.290925000000026,
+     21.57425000000005
+    ]
+   },
+   "latency_ms": {
+    "p50": 39.10429099960311,
+    "p90": 39.325000399912824,
+    "mean": 39.10839953783275
+   },
+   "hold_steps": {
+    "mean": 3.0,
+    "hist": {
+     "3": 20449
+    }
+   },
+   "effective_hz": 3.3333333333333335,
+   "episodes": [
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 36.50000000000025
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.400000000000034
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.600000000000037
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.40000000000005
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.799999999999981
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.800000000000054
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.000000000000014
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.300000000000047
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.600000000000065
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 35.10000000000023
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.9
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.199999999999962
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.60000000000005
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.29999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.300000000000118
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.899999999999995
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.900000000000027
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.900000000000126
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.099999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.300000000000075
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.499999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.0000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.79999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.1000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 54.80000000000051
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.899999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 42.80000000000034
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 31.300000000000175
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.999999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.499999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.00000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.099999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.999999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.800000000000026
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.79999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.40000000000012
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.000000000000043
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.89999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.100000000000044
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.60000000000008
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 11.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.599999999999994
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.30000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.20000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.800000000000054
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.90000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 28.10000000000013
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.500000000000078
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.199999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.399999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 37.80000000000027
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.19999999999999
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.999999999999995
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.09999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.999999999999966
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.799999999999985
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.199999999999962
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 35.70000000000024
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.900000000000126
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.400000000000105
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.099999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.40000000000002
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.199999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.900000000000084
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.900000000000126
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.599999999999985
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.300000000000047
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.49999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.1
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.30000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.90000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 14.899999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.900000000000027
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 31.500000000000178
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.999999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.500000000000078
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 43.00000000000034
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.60000000000005
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 20.700000000000024
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.200000000000117
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.699999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.199999999999974
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.500000000000064
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.700000000000053
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.500000000000107
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 5.1999999999999975
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.99999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.700000000000053
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.99999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.099999999999991
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.20000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 31.400000000000176
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.399999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.300000000000075
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.200000000000088
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.999999999999988
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.1
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.00000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.399999999999983
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 29.400000000000148
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.000000000000043
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.69999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.000000000000043
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.200000000000045
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.90000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.79999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.199999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.10000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.8999999999999915
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.80000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 26.400000000000105
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.399999999999963
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.099999999999991
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 7.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 27.100000000000115
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.099999999999987
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.500000000000036
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 6.999999999999991
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.500000000000036
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 33.2000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 14.799999999999963
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.300000000000033
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.600000000000023
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.300000000000033
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.59999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.999999999999977
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.29999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.400000000000006
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 14.899999999999963
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 13.199999999999969
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 28.500000000000135
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 10.19999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.200000000000017
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.300000000000004
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.499999999999982
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.799999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.39999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.19999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 15.299999999999962
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.099999999999973
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.00000000000003
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.699999999999967
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.800000000000054
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.0
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 24.00000000000007
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 15.099999999999962
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.799999999999983
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.099999999999987
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 8.499999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.600000000000023
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.50000000000005
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.300000000000033
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.900000000000055
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.299999999999976
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 25.800000000000097
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.100000000000016
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.69999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.600000000000065
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.300000000000047
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 32.50000000000019
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 40.80000000000031
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 23.10000000000006
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.399999999999961
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.89999999999997
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.500000000000007
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.29999999999999
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.599999999999966
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 15.69999999999996
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 21.90000000000004
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 25.100000000000087
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 22.300000000000047
+    },
+    {
+     "success": 0.0,
+     "collision": 0.0,
+     "timeout": 1.0,
+     "time": 60.00000000000058
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 20.40000000000002
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.499999999999993
+    }
+   ]
+  }
+ ]
+}

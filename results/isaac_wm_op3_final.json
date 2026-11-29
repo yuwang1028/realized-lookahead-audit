@@ -1,0 +1,10 @@
+{
+  "op": "OP3b_evasion_gain",
+  "wm_ens": 0.0,
+  "ci": [
+    0.0,
+    0.0
+  ],
+  "n": 60,
+  "members": 3
+}

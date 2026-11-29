@@ -1,0 +1,27 @@
+closed-loop means: {'mpc': 0.85, 'reactive': 0.08, 'dwa': 0.47, 'vo': 0.41} n = 100
+closed-loop-only pairwise P(x>y): mpc>reactive 1.00  mpc>dwa 1.00  mpc>vo 1.00  reactive>dwa 0.00  reactive>vo 0.00  dwa>vo 0.86
+closed-loop-only P(reactive last)=1.00
+[2s     mu=mpc      collision n=168 clusters= 45] joint gamma mean=+0.14 CI[+0.00,+0.33] P(gamma>0)=0.47
+     P(reactive last): regret=0.01 closed-loop=1.00 both=0.01
+     joint pair concordance: mpc~reactive 0.98  mpc~dwa 1.00  mpc~vo 1.00  reactive~dwa 0.01  reactive~vo 0.01  dwa~vo 0.27
+[2s     mu=mpc      progress  n=168 clusters= 45] joint gamma mean=+0.13 CI[+0.00,+0.33] P(gamma>0)=0.37
+     P(reactive last): regret=0.02 closed-loop=1.00 both=0.02
+     joint pair concordance: mpc~reactive 1.00  mpc~dwa 1.00  mpc~vo 1.00  reactive~dwa 0.02  reactive~vo 0.03  dwa~vo 0.31
+[2s     mu=reactive collision n=168 clusters= 45] joint gamma mean=+0.18 CI[+0.00,+0.33] P(gamma>0)=0.65
+     P(reactive last): regret=0.00 closed-loop=1.00 both=0.00
+     joint pair concordance: mpc~reactive 0.98  mpc~dwa 1.00  mpc~vo 1.00  reactive~dwa 0.01  reactive~vo 0.01  dwa~vo 0.33
+[2s     mu=reactive progress  n=168 clusters= 45] joint gamma mean=+0.21 CI[+0.00,+1.00] P(gamma>0)=0.55
+     P(reactive last): regret=0.09 closed-loop=1.00 both=0.09
+     joint pair concordance: mpc~reactive 1.00  mpc~dwa 1.00  mpc~vo 1.00  reactive~dwa 0.10  reactive~vo 0.10  dwa~vo 0.34
+[native mu=mpc      collision n=168 clusters= 45] joint gamma mean=+0.61 CI[+0.00,+1.00] P(gamma>0)=0.89
+     P(reactive last): regret=0.91 closed-loop=1.00 both=0.91
+     joint pair concordance: mpc~reactive 0.97  mpc~dwa 0.73  mpc~vo 0.65  reactive~dwa 0.93  reactive~vo 0.96  dwa~vo 0.22
+[native mu=mpc      progress  n=168 clusters= 45] joint gamma mean=+0.40 CI[+0.00,+1.00] P(gamma>0)=0.70
+     P(reactive last): regret=0.96 closed-loop=1.00 both=0.96
+     joint pair concordance: mpc~reactive 0.97  mpc~dwa 0.40  mpc~vo 0.38  reactive~dwa 0.98  reactive~vo 0.98  dwa~vo 0.45
+[native mu=reactive collision n=168 clusters= 45] joint gamma mean=+0.71 CI[-0.20,+1.00] P(gamma>0)=0.91
+     P(reactive last): regret=0.65 closed-loop=1.00 both=0.65
+     joint pair concordance: mpc~reactive 0.91  mpc~dwa 0.89  mpc~vo 0.93  reactive~dwa 0.71  reactive~vo 0.65  dwa~vo 0.55
+[native mu=reactive progress  n=168 clusters= 45] joint gamma mean=+0.58 CI[-0.33,+1.00] P(gamma>0)=0.81
+     P(reactive last): regret=0.71 closed-loop=1.00 both=0.71
+     joint pair concordance: mpc~reactive 0.93  mpc~dwa 0.93  mpc~vo 0.93  reactive~dwa 0.73  reactive~vo 0.73  dwa~vo 0.44

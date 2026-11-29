@@ -1,0 +1,11 @@
+size 6: OP3b native spread (0.125, 0.155), OP3b 2-s (0.61, 0.8), OP4 native (0.6071428571428571, 0.6964285714285714), OP4 2-s (0.9107142857142857, 0.9761904761904762)
+         OP4 P(reactive last) 2-s (0.0008, 0.704) native (0.378, 0.9908); retained n 2-s (68, 157) native (68, 157)
+size 5: OP3b native spread (0.095, 0.15), OP3b 2-s (0.455, 0.795), OP4 native (0.4583333333333333, 0.6785714285714286), OP4 2-s (0.8452380952380952, 0.9702380952380952)
+         OP4 P(reactive last) 2-s (0.0, 0.9032) native (0.0, 0.9934); retained n 2-s (37, 127) native (37, 127)
+size 4: OP3b native spread (0.07, 0.145), OP3b 2-s (0.24, 0.785), OP4 native (0.38095238095238093, 0.6547619047619048), OP4 2-s (0.6726190476190477, 0.9642857142857143)
+         OP4 P(reactive last) 2-s (0.0, 0.9776) native (0.0, 0.9996); retained n 2-s (12, 100) native (12, 100)
+R1 hold reversal bank-robust (size-6, >=100 retained): True
+R2 OP3b native < 0.20 for all size-6/5: True
+R3 OP4 native > 0.20 for all subsets: True
+choice usage OP4 {'mpc': [68, 27, 19, 24, 10, 13, 7], 'dwa': [87, 23, 25, 11, 2, 14, 6], 'vo': [86, 20, 25, 10, 4, 15, 8], 'reactive': [47, 26, 29, 11, 0, 34, 21]}
+choice usage OP3b {'mpc': [104, 19, 14, 5, 36, 16, 6], 'dwa': [102, 15, 27, 27, 0, 20, 9], 'vo': [97, 14, 28, 26, 0, 28, 7], 'reactive': [52, 62, 57, 10, 0, 8, 11]}

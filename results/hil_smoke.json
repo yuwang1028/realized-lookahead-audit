@@ -1,0 +1,167 @@
+{
+ "device": "cuda",
+ "members": [
+  "ckpt/L3_wm_state_s0.pt",
+  "ckpt/L3_wm_state_s1.pt",
+  "ckpt/L3_wm_state_s2.pt"
+ ],
+ "cells": [
+  {
+   "K": 1,
+   "budget_ms": 15.0,
+   "n": 5,
+   "level": "L3",
+   "success": {
+    "mean": 0.8,
+    "ci95": [
+     0.4,
+     1.0
+    ]
+   },
+   "collision": {
+    "mean": 0.2,
+    "ci95": [
+     0.0,
+     0.6
+    ]
+   },
+   "timeout": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "time": {
+    "mean": 16.57999999999999,
+    "ci95": [
+     12.779999999999985,
+     18.900499999999997
+    ]
+   },
+   "latency_ms": {
+    "p50": 13.913873001001775,
+    "p90": 14.1585102002864,
+    "mean": 13.962040606308298
+   },
+   "hold_steps": {
+    "mean": 1.006075334143378,
+    "hist": {
+     "1": 818,
+     "2": 5
+    }
+   },
+   "effective_hz": 9.939613526570048,
+   "episodes": [
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 18.699999999999996
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 19.60000000000001
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.899999999999984
+    }
+   ]
+  },
+  {
+   "K": 3,
+   "budget_ms": 15.0,
+   "n": 5,
+   "level": "L3",
+   "success": {
+    "mean": 0.8,
+    "ci95": [
+     0.4,
+     1.0
+    ]
+   },
+   "collision": {
+    "mean": 0.2,
+    "ci95": [
+     0.0,
+     0.6
+    ]
+   },
+   "timeout": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "time": {
+    "mean": 19.54000000000003,
+    "ci95": [
+     12.579999999999984,
+     28.720000000000134
+    ]
+   },
+   "latency_ms": {
+    "p50": 39.58877399963967,
+    "p90": 39.87549319972459,
+    "mean": 39.58085794774188
+   },
+   "hold_steps": {
+    "mean": 3.0,
+    "hist": {
+     "3": 325
+    }
+   },
+   "effective_hz": 3.3333333333333335,
+   "episodes": [
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.999999999999986
+    },
+    {
+     "success": 0.0,
+     "collision": 1.0,
+     "timeout": 0.0,
+     "time": 9.099999999999984
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 17.59999999999998
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 36.50000000000025
+    },
+    {
+     "success": 1.0,
+     "collision": 0.0,
+     "timeout": 0.0,
+     "time": 16.499999999999964
+    }
+   ]
+  }
+ ]
+}

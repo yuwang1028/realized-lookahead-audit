@@ -1,0 +1,1226 @@
+{
+ "Gd": {
+  "success": 0.0,
+  "collision": 0.6333333333333333,
+  "timeout": 0.36666666666666664,
+  "steps": 719.9166666666666,
+  "fallback_rate": 0.38334076826400065,
+  "escape_rate": 0.0,
+  "gated_frac": 0.5853566018955801,
+  "n": 60,
+  "episodes": [
+   {
+    "seed": 2000000,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 505,
+    "fallback_rate": 0.6198019801980198,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7206304303899778
+   },
+   {
+    "seed": 2000001,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7985012489592007,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8692756036636137
+   },
+   {
+    "seed": 2000002,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.9367194004995837,
+    "escape_rate": 0.0,
+    "gated_frac": 0.9549864908494622
+   },
+   {
+    "seed": 2000003,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 357,
+    "fallback_rate": 0.3949579831932773,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5693134396615785
+   },
+   {
+    "seed": 2000004,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3147207259256713
+   },
+   {
+    "seed": 2000005,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.318493092490949
+   },
+   {
+    "seed": 2000006,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 207,
+    "fallback_rate": 0.14492753623188406,
+    "escape_rate": 0.0,
+    "gated_frac": 0.4356699201419694
+   },
+   {
+    "seed": 2000007,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7926727726894255,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8499039915716493
+   },
+   {
+    "seed": 2000008,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 568,
+    "fallback_rate": 0.4876760563380282,
+    "escape_rate": 0.0,
+    "gated_frac": 0.70523138832998
+   },
+   {
+    "seed": 2000009,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 501,
+    "fallback_rate": 0.5129740518962076,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7014542343883658
+   },
+   {
+    "seed": 2000010,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 349,
+    "fallback_rate": 0.33810888252148996,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5278638676100812
+   },
+   {
+    "seed": 2000011,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 174,
+    "fallback_rate": 0.017241379310344827,
+    "escape_rate": 0.0,
+    "gated_frac": 0.35784658691062593
+   },
+   {
+    "seed": 2000012,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 406,
+    "fallback_rate": 0.47783251231527096,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6333065245802754
+   },
+   {
+    "seed": 2000013,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3217216945062757
+   },
+   {
+    "seed": 2000014,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 497,
+    "fallback_rate": 0.49899396378269617,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6456288752925716
+   },
+   {
+    "seed": 2000015,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 345,
+    "fallback_rate": 0.4434782608695652,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6353149955634425
+   },
+   {
+    "seed": 2000016,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 387,
+    "fallback_rate": 0.43669250645994834,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5935242313979852
+   },
+   {
+    "seed": 2000017,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 844,
+    "fallback_rate": 0.7239336492890995,
+    "escape_rate": 0.0,
+    "gated_frac": 0.807718348002708
+   },
+   {
+    "seed": 2000018,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 252,
+    "fallback_rate": 0.2261904761904762,
+    "escape_rate": 0.0,
+    "gated_frac": 0.45918367346938727
+   },
+   {
+    "seed": 2000019,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 81,
+    "fallback_rate": 0.25925925925925924,
+    "escape_rate": 0.0,
+    "gated_frac": 0.4396573444192492
+   },
+   {
+    "seed": 2000020,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 376,
+    "fallback_rate": 0.6196808510638298,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7494029526704299
+   },
+   {
+    "seed": 2000021,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 394,
+    "fallback_rate": 0.5532994923857868,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6698953693152385
+   },
+   {
+    "seed": 2000022,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 801,
+    "fallback_rate": 0.5405742821473158,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7668220846390986
+   },
+   {
+    "seed": 2000023,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 367,
+    "fallback_rate": 0.42779291553133514,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6047934160040038
+   },
+   {
+    "seed": 2000024,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 426,
+    "fallback_rate": 0.5633802816901409,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7410175337740731
+   },
+   {
+    "seed": 2000025,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3154174242552947
+   },
+   {
+    "seed": 2000026,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.312358748661827
+   },
+   {
+    "seed": 2000027,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 459,
+    "fallback_rate": 0.5272331154684096,
+    "escape_rate": 0.0,
+    "gated_frac": 0.688631007958739
+   },
+   {
+    "seed": 2000028,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3147717038522291
+   },
+   {
+    "seed": 2000029,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 339,
+    "fallback_rate": 0.4778761061946903,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6782854734814279
+   },
+   {
+    "seed": 2000030,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 519,
+    "fallback_rate": 0.4836223506743738,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6328889937477877
+   },
+   {
+    "seed": 2000031,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 488,
+    "fallback_rate": 0.4569672131147541,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6293074606891936
+   },
+   {
+    "seed": 2000032,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 413,
+    "fallback_rate": 0.4430992736077482,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6215348124722043
+   },
+   {
+    "seed": 2000033,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 506,
+    "fallback_rate": 0.6027667984189723,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7393724288134228
+   },
+   {
+    "seed": 2000034,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 666,
+    "fallback_rate": 0.06756756756756757,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3572347858062161
+   },
+   {
+    "seed": 2000035,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 402,
+    "fallback_rate": 0.39303482587064675,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6073713067316481
+   },
+   {
+    "seed": 2000036,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3175075192441645
+   },
+   {
+    "seed": 2000037,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.321840643001577
+   },
+   {
+    "seed": 2000038,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31499260820064634
+   },
+   {
+    "seed": 2000039,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3264966269605236
+   },
+   {
+    "seed": 2000040,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 429,
+    "fallback_rate": 0.578088578088578,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7522953237238954
+   },
+   {
+    "seed": 2000041,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3131064249180079
+   },
+   {
+    "seed": 2000042,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31915580553620043
+   },
+   {
+    "seed": 2000043,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 484,
+    "fallback_rate": 0.6115702479338843,
+    "escape_rate": 0.0,
+    "gated_frac": 0.735242030696576
+   },
+   {
+    "seed": 2000044,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 515,
+    "fallback_rate": 0.5067961165048543,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6509213394095501
+   },
+   {
+    "seed": 2000045,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 239,
+    "fallback_rate": 0.04602510460251046,
+    "escape_rate": 0.0,
+    "gated_frac": 0.39364699854837326
+   },
+   {
+    "seed": 2000046,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7868442964196503,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8492242858842122
+   },
+   {
+    "seed": 2000047,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 489,
+    "fallback_rate": 0.5501022494887525,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7508033888401988
+   },
+   {
+    "seed": 2000048,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 401,
+    "fallback_rate": 0.39650872817955113,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5742785892411829
+   },
+   {
+    "seed": 2000049,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 850,
+    "fallback_rate": 0.6823529411764706,
+    "escape_rate": 0.0,
+    "gated_frac": 0.811452581032413
+   },
+   {
+    "seed": 2000050,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 359,
+    "fallback_rate": 0.4818941504178273,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6779603206184978
+   },
+   {
+    "seed": 2000051,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31461877007255584
+   },
+   {
+    "seed": 2000052,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.8201498751040799,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8711617869462522
+   },
+   {
+    "seed": 2000053,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 448,
+    "fallback_rate": 0.5357142857142857,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7045371720116619
+   },
+   {
+    "seed": 2000054,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3198185185814511
+   },
+   {
+    "seed": 2000055,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 429,
+    "fallback_rate": 0.5641025641025641,
+    "escape_rate": 0.0,
+    "gated_frac": 0.738356881214024
+   },
+   {
+    "seed": 2000056,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.9308909242298085,
+    "escape_rate": 0.0,
+    "gated_frac": 0.9505344185967477
+   },
+   {
+    "seed": 2000057,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7435470441298918,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8644496932828104
+   },
+   {
+    "seed": 2000058,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31466974799911357
+   },
+   {
+    "seed": 2000059,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 501,
+    "fallback_rate": 0.499001996007984,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6437736771355246
+   }
+  ]
+ },
+ "Gf": {
+  "success": 0.0,
+  "collision": 0.3,
+  "timeout": 0.7,
+  "steps": 892.4333333333333,
+  "fallback_rate": 0.30965277980773204,
+  "escape_rate": 0.0,
+  "gated_frac": 0.5304357240663251,
+  "n": 60,
+  "episodes": [
+   {
+    "seed": 2000000,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.8276436303080766,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8785535862971335
+   },
+   {
+    "seed": 2000001,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0016652789342214821,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5511223640163709
+   },
+   {
+    "seed": 2000002,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 80,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.1551020408163266
+   },
+   {
+    "seed": 2000003,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5609611038420246
+   },
+   {
+    "seed": 2000004,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.33480602898944284
+   },
+   {
+    "seed": 2000005,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3380686162891434
+   },
+   {
+    "seed": 2000006,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 352,
+    "fallback_rate": 0.3068181818181818,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5342648423005566
+   },
+   {
+    "seed": 2000007,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7926727726894255,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8498190283607197
+   },
+   {
+    "seed": 2000008,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.701082431307244,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8333531580825474
+   },
+   {
+    "seed": 2000009,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 82,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.16973618715779
+   },
+   {
+    "seed": 2000010,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.8009991673605329,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8585872317286615
+   },
+   {
+    "seed": 2000011,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 62,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.16688610928242267
+   },
+   {
+    "seed": 2000012,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.8101582014987511,
+    "escape_rate": 0.0,
+    "gated_frac": 0.868680861187106
+   },
+   {
+    "seed": 2000013,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.33959795408587706
+   },
+   {
+    "seed": 2000014,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7793505412156536,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8441095005862461
+   },
+   {
+    "seed": 2000015,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 82,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.18093578894972637
+   },
+   {
+    "seed": 2000016,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.8026644462947544,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8603544665159986
+   },
+   {
+    "seed": 2000017,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7926727726894255,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8541521521181329
+   },
+   {
+    "seed": 2000018,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.5278934221482098,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7509218508385871
+   },
+   {
+    "seed": 2000019,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 75,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.22721088435374157
+   },
+   {
+    "seed": 2000020,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 228,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.29341210168277804
+   },
+   {
+    "seed": 2000021,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7502081598667777,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8251796971911163
+   },
+   {
+    "seed": 2000022,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5597376336046369
+   },
+   {
+    "seed": 2000023,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7993338884263114,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8602015327363249
+   },
+   {
+    "seed": 2000024,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 58,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.15728360309641104
+   },
+   {
+    "seed": 2000025,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3693350779112732
+   },
+   {
+    "seed": 2000026,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.312358748661827
+   },
+   {
+    "seed": 2000027,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5579024282485564
+   },
+   {
+    "seed": 2000028,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31674285034579713
+   },
+   {
+    "seed": 2000029,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 62,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.16951942067149445
+   },
+   {
+    "seed": 2000030,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.761865112406328,
+    "escape_rate": 0.0,
+    "gated_frac": 0.834185797549661
+   },
+   {
+    "seed": 2000031,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7851790174854288,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8476779554452922
+   },
+   {
+    "seed": 2000032,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.4079933388842631,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7130282587639452
+   },
+   {
+    "seed": 2000033,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.813488759367194,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8709578752400209
+   },
+   {
+    "seed": 2000034,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7926727726894255,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8563611956023041
+   },
+   {
+    "seed": 2000035,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.6761032472939217,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8202008530306335
+   },
+   {
+    "seed": 2000036,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.33664123434552456
+   },
+   {
+    "seed": 2000037,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.34027765977331464
+   },
+   {
+    "seed": 2000038,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31619908579584743
+   },
+   {
+    "seed": 2000039,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7801831806827644,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8447722136314975
+   },
+   {
+    "seed": 2000040,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 424,
+    "fallback_rate": 0.39858490566037735,
+    "escape_rate": 0.0,
+    "gated_frac": 0.6044474393530997
+   },
+   {
+    "seed": 2000041,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3136162041835859
+   },
+   {
+    "seed": 2000042,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3192067834627579
+   },
+   {
+    "seed": 2000043,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.6919233971690258,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8277116008768168
+   },
+   {
+    "seed": 2000044,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7810158201498751,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8466753895563218
+   },
+   {
+    "seed": 2000045,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 252,
+    "fallback_rate": 0.09523809523809523,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3775510204081633
+   },
+   {
+    "seed": 2000046,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.7851790174854288,
+    "escape_rate": 0.0,
+    "gated_frac": 0.8468793012625533
+   },
+   {
+    "seed": 2000047,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 71,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.17505030181086523
+   },
+   {
+    "seed": 2000048,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.537052456286428,
+    "escape_rate": 0.0,
+    "gated_frac": 0.757905826777006
+   },
+   {
+    "seed": 2000049,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 346,
+    "fallback_rate": 0.3352601156069364,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5452990444732808
+   },
+   {
+    "seed": 2000050,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 62,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.17412771560237
+   },
+   {
+    "seed": 2000051,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31662390185049577
+   },
+   {
+    "seed": 2000052,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5552175907831788
+   },
+   {
+    "seed": 2000053,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 328,
+    "fallback_rate": 0.2804878048780488,
+    "escape_rate": 0.0,
+    "gated_frac": 0.505164260826282
+   },
+   {
+    "seed": 2000054,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.31986949650800894
+   },
+   {
+    "seed": 2000055,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 76,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.1788399570354458
+   },
+   {
+    "seed": 2000056,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 89,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.1740426507681725
+   },
+   {
+    "seed": 2000057,
+    "success": 0.0,
+    "collision": 1.0,
+    "timeout": 0.0,
+    "steps": 375,
+    "fallback_rate": 0.296,
+    "escape_rate": 0.0,
+    "gated_frac": 0.5368707482993198
+   },
+   {
+    "seed": 2000058,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.0,
+    "escape_rate": 0.0,
+    "gated_frac": 0.3156553212458977
+   },
+   {
+    "seed": 2000059,
+    "success": 0.0,
+    "collision": 0.0,
+    "timeout": 1.0,
+    "steps": 1201,
+    "fallback_rate": 0.6677768526228143,
+    "escape_rate": 0.0,
+    "gated_frac": 0.7761899097690694
+   }
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "ckpt": "wm_state_s0.pt",
+  "H": 15,
+  "n_cand": 49,
+  "torch_fp32_ms": 12.161169384000459,
+  "torch_fp16_ms": 12.821715478000442,
+  "trt_fp16_ms": 7.3785274639994896,
+  "trt_int8_error": "'TRTModule' object has no attribute 'context'"
+}

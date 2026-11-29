@@ -1,0 +1,10 @@
+{
+  "op": "OP4_compute_constrained",
+  "wm_ens": 0.0,
+  "ci": [
+    0.0,
+    0.0
+  ],
+  "n": 60,
+  "members": 3
+}

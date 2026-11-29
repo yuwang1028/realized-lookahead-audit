@@ -1,0 +1,24 @@
+{
+  "op": "OP3b_evasion_gain",
+  "prediction": "gain large \u2014 1.5x hazard/robot ratio, the 2D peak-gain column; OP3 at 2.0x lands in the capability-ceiling corner instead",
+  "v_max": 0.6001594066619873,
+  "a_brake": 3.0,
+  "a_brake_measured": 3.110693338131151,
+  "reactive": {
+    "success": 0.26666666666666666,
+    "ci": [
+      0.15,
+      0.36666666666666664
+    ],
+    "n": 60
+  },
+  "mpc": {
+    "success": 0.4666666666666667,
+    "ci": [
+      0.3333333333333333,
+      0.6
+    ],
+    "n": 60
+  },
+  "gain": 0.2
+}

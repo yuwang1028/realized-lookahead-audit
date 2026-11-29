@@ -1,0 +1,198 @@
+{
+ "closed_loop": {
+  "mpc": 0.66,
+  "dwa": 0.43,
+  "vo": 0.37,
+  "reactive": 0.08
+ },
+ "order": [
+  "mpc",
+  "dwa",
+  "vo",
+  "reactive"
+ ],
+ "R1_applicable": true,
+ "arms": {
+  "OP3b/2s/mpc/collision": {
+   "n_states": 200,
+   "spread": 0.865
+  },
+  "OP3b/2s/mpc/progress": {
+   "n_states": 200,
+   "spread": 1.0
+  },
+  "OP3b/2s/reactive/collision": {
+   "n_states": 200,
+   "spread": 0.925
+  },
+  "OP3b/2s/reactive/progress": {
+   "n_states": 200,
+   "spread": 1.0
+  },
+  "OP3b/native/mpc/collision": {
+   "n_states": 200,
+   "spread": 0.135
+  },
+  "OP3b/native/mpc/progress": {
+   "n_states": 200,
+   "spread": 0.875
+  },
+  "OP3b/native/reactive/collision": {
+   "n_states": 200,
+   "spread": 0.2
+  },
+  "OP3b/native/reactive/progress": {
+   "n_states": 200,
+   "spread": 0.79
+  },
+  "OP4/2s/mpc/collision": {
+   "n_states": 168,
+   "spread": 0.9226190476190477,
+   "mean_regret": {
+    "mpc": 0.5238095238095238,
+    "dwa": 0.6488095238095238,
+    "vo": 0.6428571428571429,
+    "reactive": 0.6845238095238095
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.77465,
+   "gamma": 0.6666666666666666,
+   "gamma_ci": [
+    0.0,
+    1.0
+   ]
+  },
+  "OP4/2s/mpc/progress": {
+   "n_states": 168,
+   "spread": 0.9226190476190477,
+   "mean_regret": {
+    "mpc": 6.393351190476191,
+    "dwa": 7.782,
+    "vo": 7.747791666666666,
+    "reactive": 8.25290476190476
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.8569,
+   "gamma": 0.6666666666666666,
+   "gamma_ci": [
+    0.0,
+    1.0
+   ]
+  },
+  "OP4/2s/reactive/collision": {
+   "n_states": 168,
+   "spread": 0.9821428571428571,
+   "mean_regret": {
+    "mpc": 0.6130952380952381,
+    "dwa": 0.7083333333333334,
+    "vo": 0.6964285714285714,
+    "reactive": 0.6904761904761905
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.33615,
+   "gamma": 0.0,
+   "gamma_ci": [
+    -0.3333333333333333,
+    1.0
+   ]
+  },
+  "OP4/2s/reactive/progress": {
+   "n_states": 168,
+   "spread": 0.9821428571428571,
+   "mean_regret": {
+    "mpc": 4.986095238095238,
+    "dwa": 5.789488095238095,
+    "vo": 5.73867261904762,
+    "reactive": 6.158982142857143
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.8433,
+   "gamma": 0.6666666666666666,
+   "gamma_ci": [
+    0.0,
+    1.0
+   ]
+  },
+  "OP4/native/mpc/collision": {
+   "n_states": 168,
+   "spread": 0.7619047619047619,
+   "mean_regret": {
+    "mpc": 0.35714285714285715,
+    "dwa": 0.3869047619047619,
+    "vo": 0.38095238095238093,
+    "reactive": 0.32142857142857145
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.01925,
+   "gamma": -0.3333333333333333,
+   "gamma_ci": [
+    -1.0,
+    0.6
+   ]
+  },
+  "OP4/native/mpc/progress": {
+   "n_states": 168,
+   "spread": 0.7738095238095238,
+   "mean_regret": {
+    "mpc": 4.308696428571429,
+    "dwa": 4.615916666666667,
+    "vo": 4.572202380952381,
+    "reactive": 3.8581845238095234
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.02225,
+   "gamma": -0.3333333333333333,
+   "gamma_ci": [
+    -1.0,
+    0.3333333333333333
+   ]
+  },
+  "OP4/native/reactive/collision": {
+   "n_states": 168,
+   "spread": 0.7976190476190477,
+   "mean_regret": {
+    "mpc": 0.3630952380952381,
+    "dwa": 0.30357142857142855,
+    "vo": 0.31547619047619047,
+    "reactive": 0.36904761904761907
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.52,
+   "gamma": 0.3333333333333333,
+   "gamma_ci": [
+    -0.6666666666666666,
+    0.6666666666666666
+   ]
+  },
+  "OP4/native/reactive/progress": {
+   "n_states": 168,
+   "spread": 0.8869047619047619,
+   "mean_regret": {
+    "mpc": 3.601803571428571,
+    "dwa": 3.2385238095238096,
+    "vo": 3.282946428571429,
+    "reactive": 3.8211845238095243
+   },
+   "n_paired": 168,
+   "n_clusters": 45,
+   "p_reactive_last": 0.69765,
+   "gamma": 0.3333333333333333,
+   "gamma_ci": [
+    -0.6666666666666666,
+    1.0
+   ]
+  }
+ },
+ "verdicts": {
+  "R1": "FAIL",
+  "R2": "PASS",
+  "R3": "PASS"
+ }
+}

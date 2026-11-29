@@ -1,0 +1,28 @@
+# Central experiment config (scripts read pieces of this as they grow).
+
+model:
+  latent: 128
+  width: 128
+  # Parameter-matched widths (all variants ~235k params, matching full@128).
+  # The fair-comparison requirement: capacity equal, prediction targets differ.
+  widths:
+    full: 128
+    state: 208
+    dr: 256
+
+train:
+  horizon: 10
+  epochs: 8
+  batch_size: 256
+  lr: 3.0e-4
+
+controller:
+  horizon: 10
+  lambda_risk: 4.0
+  lambda_unc: 0.5
+  lambda_cost: 0.3
+  tau: -0.5
+
+eval:
+  episodes: 100
+  replan_intervals: [1, 2, 5, 10]

@@ -1,0 +1,24 @@
+{
+  "op": "OP2_commitment_deficit",
+  "prediction": "gain large \u2014 cannot stop within detection envelope",
+  "v_max": 1.799988031387329,
+  "a_brake": 0.8,
+  "a_brake_measured": 54.290133803353775,
+  "reactive": {
+    "success": 0.8166666666666667,
+    "ci": [
+      0.7166666666666667,
+      0.9
+    ],
+    "n": 60
+  },
+  "mpc": {
+    "success": 0.7166666666666667,
+    "ci": [
+      0.6,
+      0.8333333333333334
+    ],
+    "n": 60
+  },
+  "gain": -0.1
+}
